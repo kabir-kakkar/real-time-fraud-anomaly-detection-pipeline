@@ -58,4 +58,4 @@ ehthumbs.db
 *.ipynb_checkpoints
 
 # Optional: uncomment to avoid committing large data
-# data/*.csv
+data/*.csv

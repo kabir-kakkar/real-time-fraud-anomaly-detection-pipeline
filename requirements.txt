@@ -1,0 +1,7 @@
+confluent-kafka
+scikit-learn
+joblib
+numpy
+scipy
+prometheus-client
+pandas

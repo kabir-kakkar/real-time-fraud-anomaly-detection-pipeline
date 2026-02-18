@@ -1,0 +1,14 @@
+# Normalize line endings to LF on checkout
+* text=auto eol=lf
+
+# Explicitly declare text files
+*.py text
+*.sh text
+*.yml text
+*.yaml text
+*.md text
+*.json text
+
+# Denote binary files
+*.joblib binary
+*.csv binary
